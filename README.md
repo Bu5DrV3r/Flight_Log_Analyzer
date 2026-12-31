@@ -384,4 +384,4 @@ Users are responsible for independently validating analytical results, recovered
 
 The application is intended to supplement established forensic examination procedures.
 
-Use of this software does not independently establish evidentiary authenticity, forensic validity, or admissibility in legal proceedings.
+Use of this software does not independently establish evidentiary authenticity, forensic validity, or admissibility in legal proceedings!
