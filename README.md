@@ -1,2 +1,2 @@
 # Flight_Log_Analyzer
-Opensource flight log parser and reporting app. Supports .bin, Mavlink, Betaflight and AClog files (experimental). 
+A portable Windows forensic utility for UAS flight log analysis, automated DataFlash recovery, flight path reconstruction, and investigative reporting.
