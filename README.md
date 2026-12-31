@@ -10,7 +10,7 @@ A portable Windows forensic utility for UAS flight log analysis, automated DataF
 
 [View All Releases](../../releases)
 
-- Windows 64-bit
+- Windows 64-bit.
 - Portable executable
 - No installation required
 - Offline operation
